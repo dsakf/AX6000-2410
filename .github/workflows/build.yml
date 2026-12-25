@@ -29,7 +29,7 @@ jobs:
           GH="https://github.com"
           git clone --depth=1 "$GH/xiaorouji/openwrt-passwall-packages.git" package/passwall-packages
           git clone --depth=1 "$GH/xiaorouji/openwrt-passwall.git" package/passwall
-          git clone --depth=1 "$GH/sbwml/luci-app-mosdns.git" package/mosdns
+          git clone --depth=1 "$GH/sbwml/openwrt-mosdns.git" package/mosdns
           git clone --depth=1 "$GH/destan19/OpenAppFilter.git" package/OpenAppFilter
           ./scripts/feeds update -a
           ./scripts/feeds install -a
